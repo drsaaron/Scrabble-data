@@ -6,7 +6,6 @@ package com.blazartech.scrabble.mq.listener;
 
 import com.blazartech.scrabble.data.app.GamePlayerRound;
 import com.blazartech.scrabble.data.process.GamePlayerRoundAddedHandler;
-import com.fasterxml.jackson.core.JsonProcessingException;
 import com.rabbitmq.client.Channel;
 import java.io.IOException;
 import org.slf4j.Logger;
@@ -45,7 +44,7 @@ public class GamePlayerRoundAddedMessageListener implements ScrabbleMessageListe
      */
     @RabbitListener(queues = "${scrabble.mq.rabbit.gameplayerroundadded.queueName}", concurrency = "4", messageConverter = "jsonMessageConverter", containerFactory = "rabbitListenerContainerFactory")
     @Override
-    public void onMessage(GamePlayerRound item, Channel channel, @Header(DELIVERY_TAG) long deliveryTag, @Header(RECEIVED_ROUTING_KEY) String topic) throws JsonProcessingException, IOException {
+    public void onMessage(GamePlayerRound item, Channel channel, @Header(DELIVERY_TAG) long deliveryTag, @Header(RECEIVED_ROUTING_KEY) String topic) throws IOException {
         log.info("json to process = {} on topic {}", item, topic);
 
         try {
