@@ -5,7 +5,7 @@
     <artifactId>ScrabbleData</artifactId>
     <version>2.49-RELEASE</version>
     <packaging>jar</packaging>
-    <properties>
+    <properties> 
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <exec.mainClass>com.blazartech.scrabble.data.ScrabbleData</exec.mainClass>
         <maven.compiler.release>25</maven.compiler.release>
