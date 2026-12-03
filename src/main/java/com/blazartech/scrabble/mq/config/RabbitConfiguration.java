@@ -177,9 +177,7 @@ public class RabbitConfiguration {
         RabbitTemplate rabbitTemplate = new RabbitTemplate(connectionFactory);
         rabbitTemplate.setMessageConverter(messageConverter);
         return rabbitTemplate;
-    }
-    
-    
+    }    
 
     @Bean
     public MessageConverter jsonMessageConverter() {
