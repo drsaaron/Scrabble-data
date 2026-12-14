@@ -59,21 +59,11 @@ public class GameCompletePABImpl implements GameCompletePAB {
         g.setGameStatus(GameStatus.Complete);
         g.setEndTimestamp(new Date());
         
-        // who won?
-        Collection<GamePlayer> players = dal.getGamePlayersForGame(g.getId());
-        GamePlayer highestScorePlayer = findHighestScorePlayer(players);
-        int winner = highestScorePlayer.getPlayerId();
-        g.setWinnerPlayerId(winner);
+        // update the sucker
         dal.updateGame(g);
         
         // send event for subsequent processing
         eventSender.sendEvent(topicName, g);
-    }
-    
-    public GamePlayer findHighestScorePlayer(Collection<GamePlayer> players) {
-        List<GamePlayer> playersList = new ArrayList<>(players);
-        Collections.sort(playersList, (p1, p2) -> Integer.compare(p2.getScore(), p1.getScore()));
-        return playersList.getFirst();
     }
     
 }

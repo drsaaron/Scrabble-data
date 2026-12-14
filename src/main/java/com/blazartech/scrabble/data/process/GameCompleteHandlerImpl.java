@@ -10,7 +10,10 @@ import com.blazartech.scrabble.data.app.GamePlayerRound;
 import com.blazartech.scrabble.data.app.Player;
 import com.blazartech.scrabble.data.app.access.ScrabbleDataAccess;
 import jakarta.transaction.Transactional;
+import java.util.ArrayList;
 import java.util.Collection;
+import java.util.Collections;
+import java.util.List;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -77,6 +80,19 @@ public class GameCompleteHandlerImpl implements GameCompleteHandler {
                 dal.updatePlayer(p);
             }
         }
-    }
 
+        // who won?
+        GamePlayer highestScorePlayer = findHighestScorePlayer(players);
+        int winner = highestScorePlayer.getPlayerId();
+        game.setWinnerPlayerId(winner);
+        dal.updateGame(game);
+        
+    }
+    
+    public GamePlayer findHighestScorePlayer(Collection<GamePlayer> players) {
+        List<GamePlayer> playersList = new ArrayList<>(players);
+        Collections.sort(playersList, (p1, p2) -> Integer.compare(p2.getScore(), p1.getScore()));
+        log.info("sorted players: {}", playersList);
+        return playersList.getFirst();
+    }
 }

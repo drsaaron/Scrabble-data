@@ -141,22 +141,6 @@ public class GameCompletePABImplTest {
                 });
     }
 
-    /**
-     * Test of findHighestScorePlayer method, of class GameCompletePABImpl.
-     */
-    @Test
-    @Sql("classpath:dalTest.sql")
-    public void testFindHighestScorePlayer() {
-        log.info("findHighestScorePlayer");
-
-        int gameId = 2;
-
-        Collection<GamePlayer> players = dal.getGamePlayersForGame(gameId);
-        GamePlayer result = instance.findHighestScorePlayer(players);
-        assertNotNull(result);
-        assertEquals(3, result.getPlayerId());
-    }
-
     @Test
     @Sql("classpath:dalTest.sql")
     public void testMarkGameComplete_invalidState() {

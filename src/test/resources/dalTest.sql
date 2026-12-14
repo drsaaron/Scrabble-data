@@ -24,6 +24,23 @@ insert into GamePlayer(GamePlayerId, GameId, PlayerId, OrderSeq, ScoreCnt) value
 insert into GamePlayer(GamePlayerId, GameId, PlayerId, OrderSeq, ScoreCnt) values(5, 2, 3, 4, 2500);
 insert into GamePlayer(GamePlayerId, GameId, PlayerId, OrderSeq, ScoreCnt) values(6, 2, 4, 3, 250);
 
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(10001, 3, 25, 'N', 'round 1', 1);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(10002, 3, 25, 'N', 'round 2', 2);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(10003, 3, 25, 'N', 'round 3', 2);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(10004, 3, 25, 'N', 'round 4', 4);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(11001, 4, 125, 'N', 'round 1', 1);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(11002, 4, 125, 'N', 'round 2', 2);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(11003, 4, 125, 'N', 'round 3', 3);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(11004, 4, 125, 'N', 'round 4', 4);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(12001, 5, 225, 'N', 'round 1', 1);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(12002, 5, 225, 'N', 'round 2', 2);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(12003, 5, 225, 'N', 'round 3', 3);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(12004, 5, 225, 'N', 'round 4', 4);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(13001, 6, 125, 'N', 'round 1', 1);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(13002, 6, 125, 'N', 'round 2', 2);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(13003, 6, 125, 'N', 'round 3', 3);
+insert into GamePlayerRound(GamePlayerRoundId, GamePlayerId, ScoreCnt, SvnLtrInd, NoteTxt, RoundCnt) values(13004, 6, 125, 'N', 'round 4', 4);
+
 insert into GamePlayer(GamePlayerId, GameId, PlayerId, OrderSeq) values(7, 3, 1, 2);
 insert into GamePlayer(GamePlayerId, GameId, PlayerId, OrderSeq) values(8, 3, 4, 1);
 
